@@ -163,7 +163,7 @@ module.exports = (app) => {
 	});
 
 	//This retrieve all cleared waste report for super admin map
-	app.get('/api/cleared-waste', authMiddleware, async (req, res) => {
+	app.get('/api/cleared-waste', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		try {
 			const clearedWaste = await Report.find({status: "cleared"});
