@@ -120,7 +120,7 @@ module.exports = (app) => {
 	});
 
 	//This retrieve all pending waste report for super admin map
-	app.get('/api/pending-waste', authMiddleware, async (req, res) => {
+	app.get('/api/pending-waste', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		try {
 			const pendingWaste = await Report.find({status: "pending"});
