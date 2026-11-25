@@ -106,7 +106,7 @@ module.exports = (app) => {
 	});
 
 	//This retrieve all waste report for super admin map
-	app.get('/api/all-waste-location', authMiddleware, async (req, res) => {
+	app.get('/api/all-waste-location', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		try {
 			const getAllWasteLocation = await Report.find();
