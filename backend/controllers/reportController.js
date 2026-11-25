@@ -149,7 +149,7 @@ module.exports = (app) => {
 	});
 
 	//This retrieve all assigned waste report for super admin map
-	app.get('/api/assigned-waste', authMiddleware, async (req, res) => {
+	app.get('/api/assigned-waste', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		try {
 			const assignedWaste = await Report.find({status: "assigned"});
