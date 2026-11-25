@@ -133,8 +133,8 @@ module.exports = (app) => {
 		}
 	});
 
-	//This retrieve all pending waste report for super admin map
-	app.get('/api/pending-waste-lga', authMiddleware, async (req, res) => {
+	//This retrieve all pending waste report for admin map
+	app.get('/api/pending-waste-lga', authMiddleware, authorize("admin"), async (req, res) => {
 
 		try {
 			const admin = await User.findById(req.user.id);
