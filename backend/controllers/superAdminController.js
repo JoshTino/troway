@@ -89,4 +89,18 @@ module.exports = (app) => {
 
 	});
 
+	app.get('/api/super-admin-managed-users', authMiddleware, authorize("super_admin"), async (req, res) => {
+
+		try {
+			const countUsers = await User.countDocuments({addedBy: req.user.id});
+
+			if (countUsers) return res.status(200).json(countUsers);
+
+			return res.status(404).json({message: "Nil"});
+
+		} catch (err) {
+			return res.status(500).json(err);
+		}
+	});
+
 }
