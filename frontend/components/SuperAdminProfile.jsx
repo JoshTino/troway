@@ -11,6 +11,7 @@ const SuperAdminProfile = () => {
 	const token = localStorage.getItem("token");
 
 	const [profile, setProfile] = useState([]);
+	const [count, setCount] = useState([]);
 
 	useEffect( () => {
 
@@ -29,6 +30,25 @@ const SuperAdminProfile = () => {
 		}
 
 		fetchData();
+	}, []);
+
+	useEffect( () => {
+
+		const fetchCount = async () => {
+
+			const response = await fetch(`${BASE_URL}/api/super-admin-managed-users`, {
+				method: "GET",
+				headers: {
+					"Content-Type": "application/json",
+					"Authorization": `Bearer ${token}`
+				}
+			});
+
+			const result = await response.json();
+			setCount(result);
+		}
+
+		fetchCount();
 	}, []);
 
 	return(
