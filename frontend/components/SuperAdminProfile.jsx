@@ -68,7 +68,7 @@ const SuperAdminProfile = () => {
 							<span className="self-start"><span className="font-nunito text-xs p-0.5 rounded-sm font-bold my-2">Account Status:</span> <span className="text-green-700 text-xs font-bold font-nunito">Active</span></span>
 							<span className="self-start"><span className="font-nunito text-xs p-0.5 rounded-sm font-bold my-2">Date Joined:</span> <span className="text-green-700 text-xs font-bold font-nunito">{FormatDate(profile.createdAt)}</span></span>
 							<span className="self-start"><span className="font-nunito text-xs p-0.5 rounded-sm font-bold my-2">Account ID:</span> <span className="text-green-700 text-xs font-bold font-nunito">{profile._id}</span></span>
-							<span className="self-start"><span className="font-nunito text-xs p-0.5 rounded-sm font-bold my-2">Total Users Managed:</span> <span className="text-green-700 text-xs font-bold font-nunito">758</span></span>
+							<span className="self-start"><span className="font-nunito text-xs p-0.5 rounded-sm font-bold my-2">Total Users Managed:</span> <span className="text-green-700 text-xs font-bold font-nunito">{count}</span></span>
 						</div>
 					</div>
 				</div>
