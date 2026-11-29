@@ -96,7 +96,7 @@ module.exports = (app) => {
 
 			if (countUsers) return res.status(200).json(countUsers);
 
-			return res.status(404).json({message: "Nil"});
+			return res.status(404).json({message: "0"});
 
 		} catch (err) {
 			return res.status(500).json(err);
