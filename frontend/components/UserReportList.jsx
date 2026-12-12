@@ -41,7 +41,7 @@ const UserReportList = () => {
 				</div>
 				<div className="bg-white w-11/12 rounded-lg mt-3 p-6 shadow-lg">
 					<div className="mb-4"> 
-						<h1 className="text-gray-700 text-xl font-bold text-center font-nunito">Your report(s)</h1>
+						<h1 className="text-gray-700 text-xl font-bold text-center font-nunito">Your total report(s)</h1>
 					</div>
 					{reports.map((report, i) => (
 						<div key={i} className="flex justify-between relative mb-4 bg-green-100 py-4 px-2 rounded-sm border-2 border-green-300 border-dashed font-bold font-nunito text-lg">
