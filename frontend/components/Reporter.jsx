@@ -112,7 +112,7 @@ const Reporter = () => {
 							<h2 className="text-gray-700 text-xl font-bold font-nunito">Request for sanitation workers</h2>
 						</div>
 						<div className="mb-6">
-							<span className="text-green-700 font-nunito">Upload a Picture of The Waste</span>
+							<span className="text-green-700 font-nunito">Upload picture of the waste</span>
 							<input type="file" name="file" required accept="image/*" onChange={handleChange} className="text-sm text-stone-500 w-full file:mr-5 file:py-2 file:px-4 file:rounded-full file:border-0 file:font-bold file:bg-green-50 file:text-green-700 hover:file:bg-green-100 hover:file:cursor-pointer" />
 						</div>
 						<div className="mb-4">
