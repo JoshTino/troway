@@ -72,6 +72,7 @@ module.exports = (app) => {
 
 	});
 
+	//Returns Super Admin's Details
 	app.get('/api/super-admin-profile-data', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 
