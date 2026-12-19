@@ -90,6 +90,7 @@ module.exports = (app) => {
 
 	});
 
+	//Returns All Sub-admin Managed By Super Admin
 	app.get('/api/super-admin-managed-users', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		try {
