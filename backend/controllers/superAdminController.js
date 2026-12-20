@@ -45,6 +45,7 @@ module.exports = (app) => {
 		}
 	});
 
+	//Create New Admin
 	app.post('/api/add-admin', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		const {name, email, lga} = req.body;
