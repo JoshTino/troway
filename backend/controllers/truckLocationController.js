@@ -74,6 +74,7 @@ module.exports = (app) => {
 		}
 	});
 
+	//Returns Moving Truck Locations To Super Admin
 	app.get('/api/truck-latest-location-super-admin', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		try {
