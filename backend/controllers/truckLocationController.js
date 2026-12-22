@@ -4,6 +4,8 @@ const authorize = require('../middleware/authorize');
 const User = require('../models/userModel');
 
 module.exports = (app) => {
+
+	//Insert Real Time Moderator Location
 	app.post('/api/truck-location', authMiddleware, authorize("moderator"), async (req, res) => {
 			const {lat, lng} = req.body;
 			const truckId = req.user.id;
