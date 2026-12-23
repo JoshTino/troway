@@ -245,7 +245,7 @@ module.exports = (app) => {
 		}
 	});
 
-
+	// Retrieve percentage of waste categories
 	app.get('/api/waste-percentage', authMiddleware, authorize("super_admin"), async (req, res) => {
 
 		try {
