@@ -4,6 +4,7 @@ const bcrypt = require('bcryptjs');
 
 module.exports = (app) => {
 
+	//Check And Validate Credentials And Log In User
 	app.post('/login', async (req, res) => {
 		const {email, password} = req.body;
 
