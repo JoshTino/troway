@@ -20,6 +20,7 @@ module.exports = (app) => {
 		}
 	});
 
+	//Return All Tasks Assigned To Moderator
 	app.get('/api/moderator-task', authMiddleware, authorize("moderator"), async (req, res) => {
 		const moderatorId =  req.user.id;
 
