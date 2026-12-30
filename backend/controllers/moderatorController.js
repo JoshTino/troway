@@ -35,6 +35,7 @@ module.exports = (app) => {
 		}
 	});
 
+	//Set Status Of Assigned Tasks To Completed
 	app.post('/api/mark-completed-task/:id', authMiddleware, authorize("moderator"), multer.upload.single("file"), async (req, res) => {
 
 		const reportId = req.params.id;
@@ -55,6 +56,7 @@ module.exports = (app) => {
 		}
 	});
 
+	//Add New Reporter To DB
 	app.post('/api/add-reporter/', authMiddleware, authorize("moderator"), async (req, res) => {
 		const {name, email} = req.body;
 		const moderatorId = req.user.id;
