@@ -84,7 +84,7 @@ module.exports = (app) => {
 
 	});
 
-
+	//Return Moderator Profile Data
 	app.get('/api/moderator-profile-data', authMiddleware, authorize("moderator"), async (req, res) => {
 
 
