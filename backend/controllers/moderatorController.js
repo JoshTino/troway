@@ -9,6 +9,7 @@ const bcrypt = require('bcryptjs');
 
 module.exports = (app) => {
 
+	//Return Moderator's Detail
 	app.get('/api/moderator', authMiddleware, authorize("moderator"), async (req, res) => {
 
 		try {
